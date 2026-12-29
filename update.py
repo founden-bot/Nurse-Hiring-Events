@@ -78,7 +78,9 @@ def main():
     written = {}
 
     def page(path, title, description, lines):
-        written[path] = "\n".join(["---", f"title: {json.dumps(title)}", f"description: {json.dumps(description)}", "---", "", f"# {title}", "", *lines, ""])
+        # GitHub Pages makes the README the home page only when it carries no front matter.
+        head = [] if path == "README.md" else ["---", f"title: {json.dumps(title)}", f"description: {json.dumps(description)}", "---", ""]
+        written[path] = "\n".join([*head, f"# {title}", "", *lines, ""])
 
     for name, some in ranked:
         if len(some) >= STATE_MIN:

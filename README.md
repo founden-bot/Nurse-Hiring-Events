@@ -1,13 +1,8 @@
----
-title: "Nurse Hiring Events and Job Fairs, January 2027"
-description: "81 coming days on which US hospitals, clinics and nursing homes meet RNs, LPNs, CNAs and new graduates to hire them. Updated every day."
----
-
 # Nurse Hiring Events and Job Fairs, January 2027
 
 The days US hospitals, dialysis clinics and nursing homes meet nurses to hire them: hiring events, career fairs, open houses and information sessions, in person and online.
 
-**81 events at 32 employers, 27 of them online. Updated Dec 29, 2026.** Next: CenterPointe Hospital Job Fair - 12/30! RN and BHAs NEEDED!, Acadia Healthcare, Wednesday, Dec 30, 9 am to 4 pm CT.
+**82 events at 32 employers, 27 of them online. Updated Dec 29, 2026.** Next: CenterPointe Hospital Job Fair - 12/30! RN and BHAs NEEDED!, Acadia Healthcare, Wednesday, Dec 30, 9 am to 4 pm CT.
 
 [NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs?utm_source=github&utm_medium=nurse-events-list) reads the employers' own event calendars and job postings every day, and this list follows. An event leaves the list when it is over. Events by invitation only are not on it.
 
@@ -38,7 +33,7 @@ Where an event was announced in a job posting, its name opens that posting, whic
 | Wednesday, Jan 6, 11 am to 2 pm ET | [Registered Nurse (RN) Hiring Event](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-hiring-event-wednesday-january-6-2027?utm_source=github&utm_medium=nurse-events-list) | RWJBarnabas Health | Robert Wood Johnson University Hospital, 1 Robert Wood Johnson Place, New Brunswick, NJ |  |
 | Wednesday, Jan 6, 2 pm to 5 pm ET | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-events-list) | Jefferson Health | 559 West Germantown Pike, East Norriton, PA |  |
 | Thursday, Jan 7, 9 am to 4 pm ET | [Baptist Health South Florida Nursing Virtual Hiring Event](https://nursingjobs.now/employers/baptist-health-south-florida?utm_source=github&utm_medium=nurse-events-list#open-roles) | Baptist Health South Florida | Online, Florida |  |
-| Thursday, Jan 7, 9 am to 4 pm ET | [Emory Decatur Hospital Emergency RN Hiring Event](https://nursingjobs.now/jobs/emory-healthcare/emory-decatur-hospital-emergency-rn-hiring-event?utm_source=github&utm_medium=nurse-events-list) | Emory Healthcare | Emory Conference Center, 1615 Clifton Rd NE, Atlanta, GA |  |
+| Thursday, Jan 7, 9 am to 4 pm ET | [Emergency Department Registered Nurse In-Person Hiring Event](https://nursingjobs.now/jobs/emory-healthcare/emory-decatur-hospital-emergency-rn-hiring-event?utm_source=github&utm_medium=nurse-events-list) | Emory Healthcare | Emory Conference Center, Atlanta, GA |  |
 | Thursday, Jan 7, 9 am to 3 pm ET | [Virtual Hiring Event for PCTs - Fort Wayne, Indiana](https://nursingjobs.now/employers/davita?utm_source=github&utm_medium=nurse-events-list#open-roles) | DaVita | Online, Indiana |  |
 | Thursday, Jan 7, 10 am to 2 pm ET | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-events-list) | Jefferson Health | Neshaminy Interplex, 3 Interplex Dr, Feasterville-Trevose, PA |  |
 | Thursday, Jan 7, 10 am to 1 pm ET | [Sentara Hampton Roads and North Carolina Hospitals Registered Nurse Early Talent hiring event](https://nursingjobs.now/jobs/sentara-health/events-sentara-s-registered-nurse-early-talent-hiring-events?utm_source=github&utm_medium=nurse-events-list) | Sentara Health | Sentara Park, 1330 Sentara Park, Virginia Beach, VA | Jan 4 |
@@ -64,6 +59,7 @@ Where an event was announced in a job posting, its name opens that posting, whic
 | Thursday, Jan 14, 7 am to 11 am CT | [Hiring Event! (BHAs, CNAs, RNs, RBTs) - TrustPoint Behavioral Health & Murfreesboro Rehab](https://nursingjobs.now/jobs/acadia-healthcare/hiring-event-bhas-cnas-rns-rbts-trustpoint-behavioral-health-murfreesboro-rehab?utm_source=github&utm_medium=nurse-events-list) | Acadia Healthcare | Trustpoint Hospital, Green Entrance, 1009 N Thompson Ln, Murfreesboro, TN |  |
 | Thursday, Jan 14, 9 am to 4 pm ET | [Courtney Manor - Onsite Hiring Event](https://nursingjobs.now/employers/ciena-healthcare?utm_source=github&utm_medium=nurse-events-list#open-roles) | Ciena Healthcare | 1167 E Hopson St, Bad Axe, MI |  |
 | Thursday, Jan 14, 9 am to 2 pm CT | [Houston Methodist Hospital Experienced RN Job Fair](https://nursingjobs.now/employers/houston-methodist?utm_source=github&utm_medium=nurse-events-list#open-roles) | Houston Methodist | Houston, TX |  |
+| Thursday, Jan 14, 9 am to 3 pm ET | [Oncology Registered Nurse In-Person Hiring Event](https://nursingjobs.now/employers/emory-healthcare?utm_source=github&utm_medium=nurse-events-list#open-roles) | Emory Healthcare | Emory Northlake, Atlanta, GA |  |
 | Thursday, Jan 14, 9 am to 4 pm ET | [Regency at Troy - Onsite Hiring Event](https://nursingjobs.now/employers/ciena-healthcare?utm_source=github&utm_medium=nurse-events-list#open-roles) | Ciena Healthcare | 2685 W Maple Rd, Troy, MI |  |
 | Thursday, Jan 14, 10 am to 1 pm ET | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-events-list) | Jefferson Health | Jefferson Health Cherry Hill Hospital, 2201 Chapel Ave W, Cherry Hill, NJ |  |
 | Thursday, Jan 14, 11 am to 12 pm ET | [Neonatal APP: Virtual Info Session](https://nursingjobs.now/employers/childrens-hospital-of-philadelphia?utm_source=github&utm_medium=nurse-events-list#open-roles) | Children's Hospital of Philadelphia | Online |  |
@@ -185,7 +181,7 @@ Where an event was announced in a job posting, its name opens that posting, whic
 
 ## By state
 
-[Florida](states/florida.md) (10), [Virginia](states/virginia.md) (10), [Michigan](states/michigan.md) (7), [Pennsylvania](states/pennsylvania.md) (7), [Tennessee](states/tennessee.md) (7), [Texas](states/texas.md) (7), [North Carolina](states/north-carolina.md) (6), [Colorado](states/colorado.md) (3), [Georgia](states/georgia.md) (3), [Maryland](states/maryland.md) (3), Indiana (2), Massachusetts (2), Missouri (2), New Jersey (2), Ohio (2), California (1), Mississippi (1), New York (1), Rhode Island (1), Wisconsin (1)
+[Florida](states/florida.md) (10), [Virginia](states/virginia.md) (10), [Michigan](states/michigan.md) (7), [Pennsylvania](states/pennsylvania.md) (7), [Tennessee](states/tennessee.md) (7), [Texas](states/texas.md) (7), [North Carolina](states/north-carolina.md) (6), [Georgia](states/georgia.md) (4), [Colorado](states/colorado.md) (3), [Maryland](states/maryland.md) (3), Indiana (2), Massachusetts (2), Missouri (2), New Jersey (2), Ohio (2), California (1), Mississippi (1), New York (1), Rhode Island (1), Wisconsin (1)
 
 ## What to bring
 

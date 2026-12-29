@@ -474,8 +474,8 @@
    "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=baptist-health-south-florida-2027-01-07-baptist-health-south-florida-nursing-virtual-hiring-event"
   },
   {
-   "id": "emory-healthcare-2027-01-07-emory-decatur-hospital-emergency-rn-hiring-event",
-   "title": "Emory Decatur Hospital Emergency RN Hiring Event",
+   "id": "emory-healthcare-2027-01-07-emergency-department-registered-nurse-in-person-hiring-event",
+   "title": "Emergency Department Registered Nurse In-Person Hiring Event",
    "kind": "Hiring event",
    "employer": "Emory Healthcare",
    "employer_slug": "emory-healthcare",
@@ -484,21 +484,21 @@
    "time_zone": "America/New_York",
    "when": "Thursday, Jan 7, 9 am to 4 pm ET",
    "online": false,
-   "where": "Emory Conference Center, 1615 Clifton Rd NE, Atlanta, GA",
+   "where": "Emory Conference Center, Atlanta, GA",
    "venue": "Emory Conference Center",
-   "street": "1615 Clifton Rd NE",
+   "street": null,
    "city": "Atlanta",
    "state": "GA",
    "state_name": "Georgia",
    "for": [
     "RNs"
    ],
-   "about": "Join us for an in-person hiring event, and let's see how you can grow your career with a nurse-empowered health care organization who offers life-saving, innovative care to medically complex patients.",
+   "about": "Join us on Thursday, January 7, for our Emergency Department RN Hiring Event and discover which Emory Healthcare ED is the right fit for you.",
    "sign_up_by": null,
    "sign_up_by_words": null,
    "posting": "https://nursingjobs.now/jobs/emory-healthcare/emory-decatur-hospital-emergency-rn-hiring-event",
    "jobs": "https://nursingjobs.now/employers/emory-healthcare#open-roles",
-   "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=emory-healthcare-2027-01-07-emory-decatur-hospital-emergency-rn-hiring-event"
+   "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=emory-healthcare-2027-01-07-emergency-department-registered-nurse-in-person-hiring-event"
   },
   {
    "id": "davita-2027-01-07-virtual-hiring-event-for-pcts-fort-wayne-indiana",
@@ -1173,6 +1173,33 @@
    "posting": null,
    "jobs": "https://nursingjobs.now/employers/houston-methodist#open-roles",
    "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=houston-methodist-2027-01-14-houston-methodist-hospital-experienced-rn-job-fair"
+  },
+  {
+   "id": "emory-healthcare-2027-01-14-oncology-registered-nurse-in-person-hiring-event",
+   "title": "Oncology Registered Nurse In-Person Hiring Event",
+   "kind": "Hiring event",
+   "employer": "Emory Healthcare",
+   "employer_slug": "emory-healthcare",
+   "starts": "2027-01-14T09:00",
+   "ends": "2027-01-14T15:00",
+   "time_zone": "America/New_York",
+   "when": "Thursday, Jan 14, 9 am to 3 pm ET",
+   "online": false,
+   "where": "Emory Northlake, Atlanta, GA",
+   "venue": "Emory Northlake",
+   "street": null,
+   "city": "Atlanta",
+   "state": "GA",
+   "state_name": "Georgia",
+   "for": [
+    "RNs"
+   ],
+   "about": "Join us on Thursday, January 14, for our Oncology RN Hiring Event and discover what's next for you at Emory Healthcare.",
+   "sign_up_by": null,
+   "sign_up_by_words": null,
+   "posting": null,
+   "jobs": "https://nursingjobs.now/employers/emory-healthcare#open-roles",
+   "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=emory-healthcare-2027-01-14-oncology-registered-nurse-in-person-hiring-event"
   },
   {
    "id": "ciena-healthcare-2027-01-14-regency-at-troy-onsite-hiring-event",
