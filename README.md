@@ -4,11 +4,14 @@ The days US hospitals, dialysis clinics and nursing homes meet nurses to hire th
 
 **82 events at 32 employers, 27 of them online. Updated Dec 29, 2026.** Next: CenterPointe Hospital Job Fair - 12/30! RN and BHAs NEEDED!, Acadia Healthcare, Wednesday, Dec 30, 9 am to 4 pm CT.
 
-[NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs?utm_source=github&utm_medium=nurse-events-list) reads the employers' own event calendars and job postings every day, and this list follows. An event leaves the list when it is over. Events by invitation only are not on it.
+[NursingJobs.Now](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list) reads the employers' own event calendars and job postings every day, and this list follows. An event leaves the list when it is over. Events by invitation only are not on it.
 
 Where an event was announced in a job posting, its name opens that posting, which says how to sign up. For the others it opens the employer's open jobs: sign up on the employer's careers site, under Events. Confirm the hour before you travel.
 
+- All events in your calendar app: [subscribe or download](https://nursingjobs.now/api/hiring-events/events.ics)
+- The next events by email: [nursingjobs.now/nurse-hiring-events](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list)
 - New graduate? [New grad nurse jobs and residencies, 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
+- Open jobs by state: [registered nurses](https://github.com/founden-bot/Registered-Nurse-Jobs-2027), [nurse practitioners](https://github.com/founden-bot/Nurse-Practitioner-Jobs-2027), [LPNs and LVNs](https://github.com/founden-bot/LPN-LVN-Jobs-2027), [CNAs and patient care techs](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027), [travel nurses](https://github.com/founden-bot/Travel-Nurse-Jobs-2027)
 - Still in school? [Nurse externships, summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
 - The same list as data: [data/events.json](data/events.json), free to reuse with credit (CC BY 4.0)
 

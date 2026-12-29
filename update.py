@@ -99,6 +99,7 @@ def main():
           *([f"- All events in your calendar app: [subscribe or download]({doc['calendar']})",
              f"- The next events by email: [nursingjobs.now/nurse-hiring-events]({link(SITE + '/nurse-hiring-events')})"] if LIVE else []),
           f"- New graduate? [New grad nurse jobs and residencies, 2027](https://github.com/{OWNER}/2027-New-Grad-Nurse-Jobs)",
+          f"- Open jobs by state: [registered nurses](https://github.com/{OWNER}/Registered-Nurse-Jobs-2027), [nurse practitioners](https://github.com/{OWNER}/Nurse-Practitioner-Jobs-2027), [LPNs and LVNs](https://github.com/{OWNER}/LPN-LVN-Jobs-2027), [CNAs and patient care techs](https://github.com/{OWNER}/CNA-and-Patient-Care-Tech-Jobs-2027), [travel nurses](https://github.com/{OWNER}/Travel-Nurse-Jobs-2027)",
           f"- Still in school? [Nurse externships, summer 2027](https://github.com/{OWNER}/Summer-2027-Nurse-Externships)",
           "- The same list as data: [data/events.json](data/events.json), free to reuse with credit (CC BY 4.0)", "",
           "## Every event, the soonest first", "", *rows(events), "",
