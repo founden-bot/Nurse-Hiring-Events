@@ -60,6 +60,31 @@
    "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=corewell-health-2026-12-30-from-clinicals-to-careers-nurse-tech-pop-in-sessions"
   },
   {
+   "id": "acadia-healthcare-2026-12-30-nurse-open-interviews-wednesdays",
+   "title": "Nurse Open Interviews - Wednesdays",
+   "kind": "Hiring event",
+   "employer": "Acadia Healthcare",
+   "employer_slug": "acadia-healthcare",
+   "starts": "2026-12-30T09:00",
+   "ends": "2026-12-30T16:00",
+   "time_zone": "America/Denver",
+   "when": "Wednesday, Dec 30, 9 am to 4 pm MT",
+   "online": false,
+   "where": "11455 Huron Street, Westminster, CO",
+   "venue": null,
+   "street": "11455 Huron Street",
+   "city": "Westminster",
+   "state": "CO",
+   "state_name": "Colorado",
+   "for": [],
+   "about": null,
+   "sign_up_by": null,
+   "sign_up_by_words": null,
+   "posting": "https://nursingjobs.now/jobs/acadia-healthcare/nurse-open-interviews-wednesdays",
+   "jobs": "https://nursingjobs.now/employers/acadia-healthcare#open-roles",
+   "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=acadia-healthcare-2026-12-30-nurse-open-interviews-wednesdays"
+  },
+  {
    "id": "davita-2027-01-05-in-person-hiring-event-for-rns-and-lpns-memphis-tennessee",
    "title": "In-Person Hiring Event for RNs & LPNs - Memphis, Tennessee",
    "kind": "Hiring event",
@@ -411,7 +436,7 @@
    "for": [
     "RNs"
    ],
-   "about": "Join us in-person on Wednesday, January 6, 2027, from 11 AM – 2 PM to interview and learn more about available Registered Nurse job opportunities.",
+   "about": null,
    "sign_up_by": null,
    "sign_up_by_words": null,
    "posting": "https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-hiring-event-wednesday-january-6-2027",
@@ -1442,7 +1467,7 @@
    "about": "Join us at the AdventHealth Nurse Resident Hiring Event to interview with hiring managers, connect with regional leaders and learn about our facilities and training programs. Same-day job offers may be available.",
    "sign_up_by": null,
    "sign_up_by_words": null,
-   "posting": null,
+   "posting": "https://nursingjobs.now/jobs/adventhealth/adventhealth-nurse-resident-hiring-event-at-top-golf",
    "jobs": "https://nursingjobs.now/employers/adventhealth#open-roles",
    "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=adventhealth-2027-01-19-adventhealth-nurse-resident-hiring-event"
   },
@@ -1550,7 +1575,7 @@
    "about": "Join us for our upcoming AdventHealth Registered Nurse Hiring Event and explore opportunities to grow your career with AdventHealth Palm Coast & Palm Coast Parkway.",
    "sign_up_by": null,
    "sign_up_by_words": null,
-   "posting": null,
+   "posting": "https://nursingjobs.now/jobs/adventhealth/registered-nurse-hiring-event-adventhealth-palm-coast-palm-coast-parkway-january-20",
    "jobs": "https://nursingjobs.now/employers/adventhealth#open-roles",
    "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=adventhealth-2027-01-20-adventhealth-palm-coast-and-palm-coast-parkway-registered-nurse-hiring"
   },
@@ -1716,6 +1741,33 @@
    "posting": "https://nursingjobs.now/jobs/hudson-valley-hospice/hiring-event-hhas-lpns",
    "jobs": "https://nursingjobs.now/employers/hudson-valley-hospice#open-roles",
    "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=hudson-valley-hospice-2027-01-20-hiring-event-hhas-and-lpns"
+  },
+  {
+   "id": "wellstar-health-system-2027-01-21-experienced-nurse-rn-hiring-event-wellstar-columbia-county-medical-cen",
+   "title": "Experienced Nurse (RN) Hiring Event – Wellstar Columbia County Medical Center, Grovetown, GA",
+   "kind": "Hiring event",
+   "employer": "Wellstar Health System",
+   "employer_slug": "wellstar-health-system",
+   "starts": "2027-01-21T09:00",
+   "ends": "2027-01-21T15:00",
+   "time_zone": "America/New_York",
+   "when": "Thursday, Jan 21, 9 am to 3 pm ET",
+   "online": false,
+   "where": "Grovetown, GA",
+   "venue": null,
+   "street": null,
+   "city": "Grovetown",
+   "state": "GA",
+   "state_name": "Georgia",
+   "for": [
+    "RNs"
+   ],
+   "about": null,
+   "sign_up_by": null,
+   "sign_up_by_words": null,
+   "posting": "https://nursingjobs.now/jobs/wellstar-health-system/experienced-nurse-rn-hiring-event-wellstar-columbia-county-medical-center-grovetown-ga",
+   "jobs": "https://nursingjobs.now/employers/wellstar-health-system#open-roles",
+   "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=wellstar-health-system-2027-01-21-experienced-nurse-rn-hiring-event-wellstar-columbia-county-medical-cen"
   },
   {
    "id": "tampa-general-hospital-2027-01-22-asc-nursing-hiring-event-and-open-house",
@@ -2132,7 +2184,7 @@
    "about": "At our Nurse Resident Hiring Event, you can interview with hiring managers, connect with regional leaders and learn about training programs and opportunities across our Colorado hospitals.",
    "sign_up_by": null,
    "sign_up_by_words": null,
-   "posting": null,
+   "posting": "https://nursingjobs.now/jobs/adventhealth/rmr-nurse-resident-hiring-event-denver-college-of-nursing",
    "jobs": "https://nursingjobs.now/employers/adventhealth#open-roles",
    "calendar": "https://nursingjobs.now/api/hiring-events/events.ics?event=adventhealth-2027-02-23-adventhealth-nurse-resident-hiring-event"
   },
