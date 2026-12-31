@@ -2,7 +2,7 @@
 
 The days US hospitals, dialysis clinics and nursing homes meet nurses to hire them: hiring events, career fairs, open houses and information sessions, in person and online.
 
-**84 events at 32 employers, 27 of them online. Updated Dec 29, 2026.** Next: CenterPointe Hospital Job Fair - 12/30! RN and BHAs NEEDED!, Acadia Healthcare, Wednesday, Dec 30, 9 am to 4 pm CT.
+**81 events at 32 employers, 27 of them online. Updated Dec 29, 2026.** Next: In-Person Hiring Event for RNs & LPNs - Memphis, Tennessee, DaVita, Tuesday, Jan 5, 9 am to 4 pm CT.
 
 [NursingJobs.Now](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list) reads the employers' own event calendars and job postings every day, and this list follows. An event leaves the list when it is over. Events by invitation only are not on it.
 
@@ -19,9 +19,6 @@ Where an event was announced in a job posting, its name opens that posting, whic
 
 | When | Event | Employer | Where | Sign up by |
 |---|---|---|---|---|
-| Wednesday, Dec 30, 9 am to 4 pm CT | [CenterPointe Hospital Job Fair - 12/30! RN and BHAs NEEDED!](https://nursingjobs.now/jobs/acadia-healthcare/centerpointe-hospital-job-fair-12-30-rn-and-bhas-needed?utm_source=github&utm_medium=nurse-events-list) | Acadia Healthcare | St. Charles, MO |  |
-| Wednesday, Dec 30, 9 am to 2 pm ET | [From Clinicals to Careers: Nurse Tech Pop-In Sessions](https://nursingjobs.now/employers/corewell-health?utm_source=github&utm_medium=nurse-events-list#open-roles) | Corewell Health | 320 Michigan Street NE, Grand Rapids, MI |  |
-| Wednesday, Dec 30, 9 am to 4 pm MT | [Nurse Open Interviews - Wednesdays](https://nursingjobs.now/jobs/acadia-healthcare/nurse-open-interviews-wednesdays?utm_source=github&utm_medium=nurse-events-list) | Acadia Healthcare | 11455 Huron Street, Westminster, CO |  |
 | Tuesday, Jan 5, 9 am to 4 pm CT | [In-Person Hiring Event for RNs & LPNs - Memphis, Tennessee](https://nursingjobs.now/employers/davita?utm_source=github&utm_medium=nurse-events-list#open-roles) | DaVita | 2076 Union Ave, Memphis, TN |  |
 | Tuesday, Jan 5, 9 am to 3 pm ET | [Virtual Hiring Event for RNs - Terre Haute, Indiana](https://nursingjobs.now/employers/davita?utm_source=github&utm_medium=nurse-events-list#open-roles) | DaVita | Online, Indiana |  |
 | Tuesday, Jan 5, 10 am to 1 pm ET | [Sentara Careplex Hospital Registered Nurse Early Talent hiring event](https://nursingjobs.now/jobs/sentara-health/events-sentara-s-registered-nurse-early-talent-hiring-events?utm_source=github&utm_medium=nurse-events-list) | Sentara Health | Sentara Careplex Hospital, 3000 Coliseum Drive, Hampton, VA | Jan 4 |
@@ -186,7 +183,7 @@ Where an event was announced in a job posting, its name opens that posting, whic
 
 ## By state
 
-[Florida](states/florida.md) (10), [Virginia](states/virginia.md) (10), [Michigan](states/michigan.md) (7), [Pennsylvania](states/pennsylvania.md) (7), [Tennessee](states/tennessee.md) (7), [Texas](states/texas.md) (7), [North Carolina](states/north-carolina.md) (6), [Georgia](states/georgia.md) (5), [Colorado](states/colorado.md) (4), [Maryland](states/maryland.md) (3), Indiana (2), Massachusetts (2), Missouri (2), New Jersey (2), Ohio (2), California (1), Mississippi (1), New York (1), Rhode Island (1), Wisconsin (1)
+[Florida](states/florida.md) (10), [Virginia](states/virginia.md) (10), [Pennsylvania](states/pennsylvania.md) (7), [Tennessee](states/tennessee.md) (7), [Texas](states/texas.md) (7), [Michigan](states/michigan.md) (6), [North Carolina](states/north-carolina.md) (6), [Georgia](states/georgia.md) (5), [Colorado](states/colorado.md) (3), [Maryland](states/maryland.md) (3), Indiana (2), Massachusetts (2), New Jersey (2), Ohio (2), California (1), Mississippi (1), Missouri (1), New York (1), Rhode Island (1), Wisconsin (1)
 
 ## What to bring
 
