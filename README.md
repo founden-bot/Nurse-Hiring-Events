@@ -2,7 +2,7 @@
 
 The days US hospitals, dialysis clinics and nursing homes meet nurses to hire them: hiring events, career fairs, open houses and information sessions, in person and online.
 
-**83 events at 33 employers, 27 of them online. Updated Dec 29, 2026.** Next: In-Person Hiring Event for RNs & LPNs - Memphis, Tennessee, DaVita, Tuesday, Jan 5, 9 am to 4 pm CT.
+**84 events at 34 employers, 27 of them online. Updated Dec 29, 2026.** Next: In-Person Hiring Event for RNs & LPNs - Memphis, Tennessee, DaVita, Tuesday, Jan 5, 9 am to 4 pm CT.
 
 [NursingJobs.Now](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list) reads the employers' own event calendars and job postings every day, and this list follows. An event leaves the list when it is over. Events by invitation only are not on it.
 
@@ -39,6 +39,7 @@ Where an event was announced in a job posting, its name opens that posting, whic
 | Thursday, Jan 7, 10 am to 2 pm ET | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-events-list) | Jefferson Health | Neshaminy Interplex, 3 Interplex Dr, Feasterville-Trevose, PA |  |
 | Thursday, Jan 7, 10 am to 1 pm ET | [Sentara Hampton Roads and North Carolina Hospitals Registered Nurse Early Talent hiring event](https://nursingjobs.now/jobs/sentara-health/events-sentara-s-registered-nurse-early-talent-hiring-events?utm_source=github&utm_medium=nurse-events-list) | Sentara Health | Sentara Park, 1330 Sentara Park, Virginia Beach, VA | Jan 4 |
 | Thursday, Jan 7, 10 am to 1 pm ET | [Virtual Career Fair: RNs for ICU & SCU, Full-Time Days & Nights](https://nursingjobs.now/jobs/johns-hopkins-medicine/virtual-career-fair-rns-for-icu-scu-full-time-days-nights-jan-7-columbia-md?utm_source=github&utm_medium=nurse-events-list) | Johns Hopkins Medicine | Online, Maryland |  |
+| Thursday, Jan 7, 11 am to 3 pm ET | [Nursing Job Fair](https://nursingjobs.now/jobs/marquis-health-consulting-services/nursing-job-fair?utm_source=github&utm_medium=nurse-events-list) | Marquis Health Consulting Services | Point Pleasant, NJ |  |
 | Friday, Jan 8, 10 am to 2 pm ET | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-events-list) | Jefferson Health | Zaslow Auditorium and Frobese Classroom, 1200 Old York Road, Abington, PA |  |
 | Monday, Jan 11, 12 pm to 6 pm ET | [Job Fair (RNs and BHAs) - Erlanger Behavioral Health Hospital](https://nursingjobs.now/jobs/acadia-healthcare/job-fair-rns-and-bhas-erlanger-behavioral-health-hospital?utm_source=github&utm_medium=nurse-events-list) | Acadia Healthcare | 804 N Holtzclaw Avenue, Chattanooga, TN |  |
 | Monday, Jan 11, 12:30 pm to 3 pm ET | [Explore Nursing Support Careers at Corewell Health Royal Oak Hospital](https://nursingjobs.now/employers/corewell-health?utm_source=github&utm_medium=nurse-events-list#open-roles) | Corewell Health | Corewell Health William Beaumont University Hospital, 3601 West 13 Mile Road, Royal Oak, MI |  |
@@ -186,7 +187,7 @@ Where an event was announced in a job posting, its name opens that posting, whic
 
 ## By state
 
-[Florida](states/florida.md) (10), [Virginia](states/virginia.md) (10), [Pennsylvania](states/pennsylvania.md) (7), [Tennessee](states/tennessee.md) (7), [Texas](states/texas.md) (7), [Michigan](states/michigan.md) (6), [North Carolina](states/north-carolina.md) (6), [Georgia](states/georgia.md) (5), [Colorado](states/colorado.md) (3), [Maryland](states/maryland.md) (3), Indiana (2), Massachusetts (2), New Jersey (2), Ohio (2), California (1), Connecticut (1), Illinois (1), Mississippi (1), Missouri (1), New York (1), Rhode Island (1), Wisconsin (1)
+[Florida](states/florida.md) (10), [Virginia](states/virginia.md) (10), [Pennsylvania](states/pennsylvania.md) (7), [Tennessee](states/tennessee.md) (7), [Texas](states/texas.md) (7), [Michigan](states/michigan.md) (6), [North Carolina](states/north-carolina.md) (6), [Georgia](states/georgia.md) (5), [Colorado](states/colorado.md) (3), [Maryland](states/maryland.md) (3), [New Jersey](states/new-jersey.md) (3), Indiana (2), Massachusetts (2), Ohio (2), California (1), Connecticut (1), Illinois (1), Mississippi (1), Missouri (1), New York (1), Rhode Island (1), Wisconsin (1)
 
 ## What to bring
 
