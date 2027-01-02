@@ -12,6 +12,7 @@ Where an event was announced in a job posting, its name opens that posting, whic
 - The next events by email: [nursingjobs.now/nurse-hiring-events](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list)
 - New graduate? [New grad nurse jobs and residencies, 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - Open jobs by state: [registered nurses](https://github.com/founden-bot/Registered-Nurse-Jobs-2027), [nurse practitioners](https://github.com/founden-bot/Nurse-Practitioner-Jobs-2027), [LPNs and LVNs](https://github.com/founden-bot/LPN-LVN-Jobs-2027), [CNAs and patient care techs](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027), [travel nurses](https://github.com/founden-bot/Travel-Nurse-Jobs-2027)
+- Want to become a nursing assistant? [Paid CNA training by state](https://github.com/founden-bot/Paid-CNA-Training-by-State-2027)
 - Still in school? [Nurse externships, summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
 - The same list as data: [data/events.json](data/events.json), free to reuse with credit (CC BY 4.0)
 
