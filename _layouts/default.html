@@ -102,7 +102,7 @@
           <a href="https://nursingjobs.now/job-alerts{{ alert }}{% if alert contains '?' %}&amp;{% else %}?{% endif %}utm_content=top">Email me new jobs</a>
         {%- elsif content contains '#program-alert"' -%}
           {%- assign dates = content | split: '#program-alert"' | first | split: 'href="' | last -%}
-          <a href="{{ dates }}&amp;utm_content=top#program-alert">Email me the dates</a>
+          <a href="{{ dates }}&amp;utm_content=top#program-alert">Email me the events</a>
         {%- endif -%}
       </nav>
     {%- endcapture -%}

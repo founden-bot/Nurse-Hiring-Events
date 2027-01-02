@@ -20,4 +20,4 @@ description: "10 coming days on which employers in Virginia meet nurses to hire 
 | Tuesday, Feb 2, 2 pm to 5 pm ET | [Spring 2027 Behavioral, Nursing & Health Career Fair](https://nursingjobs.now/employers/university-of-maryland-medical-system?utm_source=github&utm_medium=nurse-events-list#open-roles) | University of Maryland Medical System | 1971 University Blvd, Lynchburg, VA |  |
 | Thursday, Apr 8, 1 pm to 4 pm ET | [James Madison University Nursing Fair](https://nursingjobs.now/employers/vcu-health?utm_source=github&utm_medium=nurse-events-list#open-roles) | VCU Health | James Madison University, Harrisonburg, VA |  |
 
-An online event is listed under the state its jobs are in. [All events](../README.md)
+An online event is listed under the state its jobs are in. [The next events by email](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list#program-alert) · [All events](../README.md)

@@ -17,4 +17,4 @@ description: "7 coming days on which employers in Texas meet nurses to hire them
 | Tuesday, Jan 19, 5:30 pm to 7:30 pm CT | [Graduate Nurse Residency Summer Expo 2027 - Central Texas Hospitals](https://nursingjobs.now/employers/baylor-scott-and-white-health?utm_source=github&utm_medium=nurse-events-list#open-roles) | Baylor Scott & White Health | Online, Texas |  |
 | Thursday, Jan 28, 5:30 pm to 7:30 pm CT | [Graduate Nurse Residency Summer Expo 2027 - North Texas Hospitals](https://nursingjobs.now/employers/baylor-scott-and-white-health?utm_source=github&utm_medium=nurse-events-list#open-roles) | Baylor Scott & White Health | Online, Texas |  |
 
-An online event is listed under the state its jobs are in. [All events](../README.md)
+An online event is listed under the state its jobs are in. [The next events by email](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list#program-alert) · [All events](../README.md)

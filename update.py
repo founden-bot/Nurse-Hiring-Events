@@ -21,7 +21,8 @@ SITE = "https://nursingjobs.now"
 LIVE = SOURCE.startswith("http")
 OWNER = "founden-bot"
 ROOT = os.environ.get("ROOT", os.path.dirname(os.path.abspath(__file__)))
-LISTS = {"events": {"repo": "Nurse-Hiring-Events", "title": "Nurse Hiring Events and Job Fairs", "tag": "utm_source=github&utm_medium=nurse-events-list"}}
+LISTS = {"events": {"repo": "Nurse-Hiring-Events", "title": "Nurse Hiring Events and Job Fairs", "tag": "utm_source=github&utm_medium=nurse-events-list", "email": "Email me the events"}}
+EMAIL_FORM = "#program-alert"  # where the page's own email form stands (apps/app/src/components/EmailJump.tsx)
 FEWEST = 5       # fewer events than this is a broken file, not a list
 STATE_MIN = 3    # a state has its own page from this many events
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
@@ -87,7 +88,7 @@ def main():
             page(f"states/{slug(name)}.md", f"Nurse Hiring Events and Job Fairs in {name}, {month}",
                  f"{len(some)} coming days on which employers in {name} meet nurses to hire them. Updated every day.",
                  [f"**{len(some)} events ahead, the soonest first. Updated {read}.**", "", *rows(some), "",
-                  f"An online event is listed under the state its jobs are in. [All events](../README.md)"])
+                  f"An online event is listed under the state its jobs are in. [The next events by email]({link(SITE + '/nurse-hiring-events' + EMAIL_FORM)}) · [All events](../README.md)"])
 
     first = events[0]
     page("README.md", f"{me['title']}, {month}",
@@ -97,7 +98,7 @@ def main():
           f"[NursingJobs.Now]({link(SITE + ('/nurse-hiring-events' if LIVE else '/new-grad-nurse-jobs'))}) reads the employers' own event calendars and job postings every day, and this list follows. An event leaves the list when it is over. Events by invitation only are not on it.", "",
           "Where an event was announced in a job posting, its name opens that posting, which says how to sign up. For the others it opens the employer's open jobs: sign up on the employer's careers site, under Events. Confirm the hour before you travel.", "",
           *([f"- All events in your calendar app: [subscribe or download]({doc['calendar']})",
-             f"- The next events by email: [nursingjobs.now/nurse-hiring-events]({link(SITE + '/nurse-hiring-events')})"] if LIVE else []),
+             f"- The next events by email: [nursingjobs.now/nurse-hiring-events]({link(SITE + '/nurse-hiring-events' + EMAIL_FORM)})"] if LIVE else []),
           f"- New graduate? [New grad nurse jobs and residencies, 2027](https://github.com/{OWNER}/2027-New-Grad-Nurse-Jobs)",
           f"- Open jobs by state: [registered nurses](https://github.com/{OWNER}/Registered-Nurse-Jobs-2027), [nurse practitioners](https://github.com/{OWNER}/Nurse-Practitioner-Jobs-2027), [LPNs and LVNs](https://github.com/{OWNER}/LPN-LVN-Jobs-2027), [CNAs and patient care techs](https://github.com/{OWNER}/CNA-and-Patient-Care-Tech-Jobs-2027), [travel nurses](https://github.com/{OWNER}/Travel-Nurse-Jobs-2027)",
           f"- Want to become a nursing assistant? [Paid CNA training by state](https://github.com/{OWNER}/Paid-CNA-Training-by-State-2027)",

@@ -16,4 +16,4 @@ description: "6 coming days on which employers in North Carolina meet nurses to 
 | Tuesday, Feb 16, 1 pm to 5:30 pm ET | [NCC Nursing Pathways: Career & College Expo](https://nursingjobs.now/employers/ecu-health?utm_source=github&utm_medium=nurse-events-list#open-roles) | ECU Health | Nash Community College, 522 North Old Carriage Road, Rocky Mount, NC |  |
 | Friday, Feb 26, 5 pm to 7 pm ET | [Networking Day - New Graduate Nurse Weekend Event](https://nursingjobs.now/employers/ecu-health?utm_source=github&utm_medium=nurse-events-list#open-roles) | ECU Health | TowneBank Tower, Greenville, NC |  |
 
-An online event is listed under the state its jobs are in. [All events](../README.md)
+An online event is listed under the state its jobs are in. [The next events by email](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list#program-alert) · [All events](../README.md)

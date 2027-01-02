@@ -20,4 +20,4 @@ description: "10 coming days on which employers in Florida meet nurses to hire t
 | Thursday, Jan 28, 1 pm to 4 pm ET | [AdventHealth Ocala Women’s Services Registered Nurse Virtual Hiring Event](https://nursingjobs.now/jobs/adventhealth/adventhealth-ocala-virtual-hiring-event-january-28-women-s-services-ob-registered-nurse?utm_source=github&utm_medium=nurse-events-list) | AdventHealth | Online, Florida |  |
 | Thursday, Feb 4, 10 am to 2 pm ET | [AdventHealth Waterman Registered Nurse Hiring Event](https://nursingjobs.now/jobs/adventhealth/registered-nurse-hiring-event-adventhealth-waterman-february-4-2027?utm_source=github&utm_medium=nurse-events-list) | AdventHealth | AdventHealth Waterman, 1000 Waterman Way, Tavares, FL |  |
 
-An online event is listed under the state its jobs are in. [All events](../README.md)
+An online event is listed under the state its jobs are in. [The next events by email](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list#program-alert) · [All events](../README.md)

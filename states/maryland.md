@@ -13,4 +13,4 @@ description: "3 coming days on which employers in Maryland meet nurses to hire t
 | Thursday, Jan 14, 12 pm to 4 pm ET | [Nursing Hiring Event - UM St. Joseph Medical Center](https://nursingjobs.now/employers/university-of-maryland-medical-system?utm_source=github&utm_medium=nurse-events-list#open-roles) | University of Maryland Medical System | 7601 Osler Dr, Towson, MD |  |
 | Wednesday, Jan 20, 9 am to 4:30 pm ET | [Registered Nurse Hiring Event- UM Capital Region Health](https://nursingjobs.now/employers/university-of-maryland-medical-system?utm_source=github&utm_medium=nurse-events-list#open-roles) | University of Maryland Medical System | 901 Harry S Truman drive, Largo, MD |  |
 
-An online event is listed under the state its jobs are in. [All events](../README.md)
+An online event is listed under the state its jobs are in. [The next events by email](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list#program-alert) · [All events](../README.md)

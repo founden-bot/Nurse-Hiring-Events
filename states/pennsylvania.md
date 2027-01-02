@@ -17,4 +17,4 @@ description: "7 coming days on which employers in Pennsylvania meet nurses to hi
 | Friday, Jan 8, 10 am to 2 pm ET | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-events-list) | Jefferson Health | Zaslow Auditorium and Frobese Classroom, 1200 Old York Road, Abington, PA |  |
 | Tuesday, Jan 12, 10:30 am to 2:30 pm ET | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-events-list) | Jefferson Health | Jefferson Alumni Hall, 1020 Locust St, Philadelphia, PA |  |
 
-An online event is listed under the state its jobs are in. [All events](../README.md)
+An online event is listed under the state its jobs are in. [The next events by email](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list#program-alert) · [All events](../README.md)

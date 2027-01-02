@@ -16,4 +16,4 @@ description: "6 coming days on which employers in Michigan meet nurses to hire t
 | Thursday, Jan 14, 9 am to 4 pm ET | [Courtney Manor - Onsite Hiring Event](https://nursingjobs.now/employers/ciena-healthcare?utm_source=github&utm_medium=nurse-events-list#open-roles) | Ciena Healthcare | 1167 E Hopson St, Bad Axe, MI |  |
 | Thursday, Jan 14, 9 am to 4 pm ET | [Regency at Troy - Onsite Hiring Event](https://nursingjobs.now/employers/ciena-healthcare?utm_source=github&utm_medium=nurse-events-list#open-roles) | Ciena Healthcare | 2685 W Maple Rd, Troy, MI |  |
 
-An online event is listed under the state its jobs are in. [All events](../README.md)
+An online event is listed under the state its jobs are in. [The next events by email](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list#program-alert) · [All events](../README.md)

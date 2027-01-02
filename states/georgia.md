@@ -15,4 +15,4 @@ description: "5 coming days on which employers in Georgia meet nurses to hire th
 | Thursday, Jan 14, 9 am to 3 pm ET | [Oncology Registered Nurse In-Person Hiring Event](https://nursingjobs.now/employers/emory-healthcare?utm_source=github&utm_medium=nurse-events-list#open-roles) | Emory Healthcare | Emory Northlake, Atlanta, GA |  |
 | Thursday, Jan 21, 9 am to 3 pm ET | [Experienced Nurse (RN) Hiring Event – Wellstar Columbia County Medical Center, Grovetown, GA](https://nursingjobs.now/jobs/wellstar-health-system/experienced-nurse-rn-hiring-event-wellstar-columbia-county-medical-center-grovetown-ga?utm_source=github&utm_medium=nurse-events-list) | Wellstar Health System | Grovetown, GA |  |
 
-An online event is listed under the state its jobs are in. [All events](../README.md)
+An online event is listed under the state its jobs are in. [The next events by email](https://nursingjobs.now/nurse-hiring-events?utm_source=github&utm_medium=nurse-events-list#program-alert) · [All events](../README.md)
